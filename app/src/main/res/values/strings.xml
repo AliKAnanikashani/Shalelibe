@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">صندوق دانش هوشمند</string>
+    <string name="inbox_title">صندوق دانش</string>
+    <string name="inbox_subtitle">خلاصه‌ساز و پالایشگر هوشمند محتوا</string>
+    <string name="empty_inbox_title">صندوق دانش شما خالی است</string>
+    <string name="empty_inbox_description">از طریق گزینه Share در یوتیوب، توییتر، تلگرام یا مرورگر، لینک محتوا را به این برنامه بفرستید یا دکمه افزودن لینک را لمس کنید.</string>
+    <string name="add_link_button">افزودن لینک</string>
+    <string name="add_link_dialog_title">افزودن لینک جدید</string>
+    <string name="url_input_placeholder">نشانی وب یا ویدیو را وارد کنید (https://...)</string>
+    <string name="title_input_placeholder">عنوان محتوا (اختیاری)</string>
+    <string name="cancel_button">انصراف</string>
+    <string name="save_button">ثبت در صندوق</string>
+    <string name="invalid_url_error">لطفاً یک آدرس اینترنتی معتبر وارد کنید</string>
+    <string name="share_received_success">لینک با موفقیت از منوی اشتراک‌گذاری دریافت و ثبت شد.</string>
+    <string name="share_received_invalid">متن اشتراک‌گذاری‌شده فاقد آدرس اینترنتی معتبر بود.</string>
+    
+    <!-- Filter categories -->
+    <string name="filter_all">همه</string>
+    <string name="filter_youtube">یوتیوب</string>
+    <string name="filter_x">ایکس (توییتر)</string>
+    <string name="filter_telegram">تلگرام</string>
+    <string name="filter_web">وب‌سایت</string>
+    
+    <!-- Reading values -->
+    <string name="reading_value_high">ارزش مطالعه: زیاد</string>
+    <string name="reading_value_medium">ارزش مطالعه: متوسط</string>
+    <string name="reading_value_low">ارزش مطالعه: کم</string>
+
+    <!-- Detail screen / modal -->
+    <string name="detail_title">جزئیات خلاصه دانش</string>
+    <string name="summary_section_title">خلاصه دو پاراگرافی</string>
+    <string name="key_points_title">سه نکته کلیدی</string>
+    <string name="core_idea_title">مهم‌ترین ایده</string>
+    <string name="source_link_button">مشاهده منبع اصلی</string>
+    <string name="deep_reading_button">مطالعه عمیق</string>
+    <string name="close_button">بستن</string>
+    <string name="delete_button">حذف</string>
+    <string name="delete_confirm_title">حذف از صندوق</string>
+    <string name="delete_confirm_message">آیا از حذف این مورد از صندوق دانش مطمئن هستید؟</string>
+    <string name="status_unread">خوانده نشده</string>
+    <string name="status_read">خوانده شده</string>
+</resources>

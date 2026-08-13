@@ -1,0 +1,6 @@
+{
+  "name": "AI Knowledge Inbox",
+  "description": "صندوق دانش هوشمند برای دریافت لینک‌های وب و ویدیوها، خلاصه‌سازی به زبان فارسی با هوش مصنوعی و ذخیره‌سازی دانش",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
